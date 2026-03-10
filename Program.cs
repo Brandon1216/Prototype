@@ -18,6 +18,7 @@ namespace Protoype
             ExamenPrototype protoSistemasOperativos = new SistemasOperativosPrototype();
             ExamenPrototype protoIA = new InteligenciaArtificialPrototype();
             ExamenPrototype protoMate = new MatematicasPrototype();
+            ExamenPrototype protoRedes = new RedesPrototype();
 
 
             ExamenPrototype examen1 = protoPatrones.Clone();
@@ -29,8 +30,8 @@ namespace Protoype
 
             Console.WriteLine(examen1.VerExamen());
 
-            ExamenPrototype examen2 = protoPatrones.Clone();
-            examen2.Materia = "Patrones de Diseño";
+            ExamenPrototype examen2 = protoRedes.Clone();
+            examen2.Materia = "Redes y comunicaciones";
             examen2.ClaveMateria = "SCD101";
             examen2.Docente = "Dr. Lopez";
             examen2.Grupo = "5B";
@@ -85,7 +86,7 @@ namespace Protoype
             Console.WriteLine(examen7.VerExamen());
 
             ExamenPrototype examen8 = protoMate.Clone();
-            examen8.Materia = "inteligencia artificial";
+            examen8.Materia = "Matematicas";
             examen8.ClaveMateria = "SCD902";
             examen8.Docente = "Ing. Brandito";
             examen8.Grupo = "5A";
