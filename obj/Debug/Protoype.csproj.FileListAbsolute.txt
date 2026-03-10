@@ -1,0 +1,7 @@
+C:\Users\brand\source\repos\Protoype\Protoype\bin\Debug\Protoype.exe.config
+C:\Users\brand\source\repos\Protoype\Protoype\bin\Debug\Protoype.exe
+C:\Users\brand\source\repos\Protoype\Protoype\bin\Debug\Protoype.pdb
+C:\Users\brand\source\repos\Protoype\Protoype\obj\Debug\Protoype.csproj.AssemblyReference.cache
+C:\Users\brand\source\repos\Protoype\Protoype\obj\Debug\Protoype.csproj.CoreCompileInputs.cache
+C:\Users\brand\source\repos\Protoype\Protoype\obj\Debug\Protoype.exe
+C:\Users\brand\source\repos\Protoype\Protoype\obj\Debug\Protoype.pdb
